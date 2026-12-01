@@ -1,0 +1,8 @@
+{
+	"name": "scratch-mongo-tx",
+	"private": true,
+	"type": "module",
+	"dependencies": {
+		"mongodb": "6"
+	}
+}
